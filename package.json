@@ -1,0 +1,28 @@
+{
+  "name": "tugas1",
+  "version": "1.0.0",
+  "description": "ini adalah aplikasi sederhana mnggunkan node js oleh owner",
+  "keywords": [
+    "padapa"
+  ],
+  "homepage": "https://github.com/witasafitri/11-mei-2026#readme",
+  "bugs": {
+    "url": "https://github.com/witasafitri/11-mei-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/witasafitri/11-mei-2026.git"
+  },
+  "license": "ISC",
+  "author": "wita",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "install": "^0.13.0"
+  },
+  "devDependencies": {}
+}
